@@ -1,3 +1,5 @@
+![Smart Protection & Automation System](assets/cover.png)
+
 # Smart Protection & Automation System — Prototype
 
 A prototype system that combines real-world protection-system installation
