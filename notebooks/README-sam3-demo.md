@@ -1,5 +1,7 @@
 # SAM 3 Cairo Street Demo
 
+![Cairo Traffic Detection — SAM 3 demo cover](traffic-cover.jpg)
+
 `sam3-cairo-street-demo.ipynb` — a Google Colab notebook that adds a vision ML layer to the Smart Protection & Automation System using Meta's **SAM 3** (open source: https://github.com/facebookresearch/sam3).
 
 ## What it does
